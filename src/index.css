@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-emerald-500;
+  font-family: 'Inter', sans-serif;
+}
+h1 {
+  @apply text-4xl font-bold text-orange-600;
+}
+h5 {
+  @apply text-lg font-bold text-orange-600;
+}
